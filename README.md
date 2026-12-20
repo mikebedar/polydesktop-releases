@@ -18,7 +18,7 @@
   <sub>The first download and release notes will appear on the <a href="https://github.com/mikebedar/polydesktop-releases/releases">Releases page</a>.</sub>
 </p>
 
-![Golden Field stretches across a Studio Display, a Pro Display XDR and a MacBook Pro.](Docs/panorama.png)
+![Golden Field spans three displays, with Align Displays below the preview and Apply Wallpaper at the bottom of the inspector.](Docs/panorama.png)
 
 ## Get the horizon just right
 
@@ -36,7 +36,7 @@ Keep your framing and alignment with each wallpaper set. Pair a light image with
 
 Choose a device model and position it beside or in front of your displays. Export its wallpaper at the right size or send it with AirDrop.
 
-![The yellow field and mountain ridge continue across an iPad, a Studio Display and an iPhone.](Docs/devices.png)
+![Golden Field spans an iPad, a Studio Display and an iPhone. The inspector shows AirDrop and orientation controls for the selected iPad.](Docs/devices.png)
 
 ## Get notified
 
