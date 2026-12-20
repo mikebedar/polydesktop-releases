@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Docs/icon.png" width="128" alt="A sunset stretching across three displays">
+  <img src="Docs/icon.png" width="128" alt="A sunlit mountain ridge and golden fields spanning three displays">
 </p>
 
 <h1 align="center">PolyDesktop</h1>
