@@ -14,15 +14,15 @@
 </p>
 
 <p align="center">
-  <strong>Coming soon for macOS 27</strong><br>
-  <sub>The first download and release notes will appear on the <a href="https://github.com/mikebedar/polydesktop-releases/releases">Releases page</a>.</sub>
+  <a href="https://github.com/mikebedar/polydesktop-releases/releases/download/v0.1/PolyDesktop-0.1.dmg"><strong>Download PolyDesktop 0.1 Public Beta for Mac</strong></a><br>
+  <sub>Free · Apple silicon · macOS 27 or later · <a href="https://github.com/mikebedar/polydesktop-releases/releases/tag/v0.1">Release notes and checksums</a></sub>
 </p>
 
-![Golden Field spans three displays, with Align Displays below the preview and Apply Wallpaper at the bottom of the inspector.](Docs/panorama.png)
+![Golden Field spans three displays in the PolyDesktop editor.](Docs/panorama.png)
 
 ## Get the horizon just right
 
-Start with the display arrangement from macOS. Pan and zoom the photo across your whole desk, then use the on-screen guides to nudge each crop one pixel at a time. Toggle the corrections to compare the result with the original layout.
+Take a photo of the on-screen markers from your usual seat. Photo Align matches the perspective across your displays, even if the side screens are angled. Adjust Camera Height and use the full-screen guides to fine-tune the seams one pixel at a time.
 
 ![Full-screen guides line up the ridge above the yellow flowers, with controls for one-pixel adjustments.](Docs/alignment.png)
 
@@ -38,6 +38,12 @@ Choose a device model and position it beside or in front of your displays. Expor
 
 ![Golden Field spans an iPad, a Studio Display and an iPhone. The inspector shows AirDrop and orientation controls for the selected iPad.](Docs/devices.png)
 
+## Install and send feedback
+
+Open the DMG and drag PolyDesktop to Applications. Start with the Golden Field sample or choose a panorama of your own. Use Preview to check the result before changing your wallpaper.
+
+If something looks off, [send beta feedback](https://cavalcade.dev/polydesktop/support/) with your display arrangement and the version from Settings → About. Your photos stay on your Mac. Usage statistics are on by default and crash reports are off. You can change either in Settings → Privacy. [Read the privacy policy](https://cavalcade.dev/polydesktop/privacy/).
+
 ## Get notified
 
-Choose **Watch → Custom → Releases** at the top of this repository to hear when the first build is available.
+Choose **Watch → Custom → Releases** at the top of this repository to hear when a new build is available.
