@@ -1,9 +1,38 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>PolyDesktop</title>
     <link>https://github.com/mikebedar/polydesktop-releases</link>
     <description>Updates to PolyDesktop, a panoramic wallpaper app for macOS.</description>
     <language>en</language>
+    <item>
+      <title>PolyDesktop 0.1 Public Beta</title>
+      <pubDate>Mon, 21 Dec 2026 15:38:37 GMT</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/mikebedar/polydesktop-releases/releases/tag/v0.1</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"># PolyDesktop 0.1 Public Beta
+
+Turn one photo into a continuous wallpaper across your Mac displays. This first public beta is for Apple silicon Macs running macOS 27 or later.
+
+## Get started
+
+1. Download **PolyDesktop-0.1.dmg**, open it and drag PolyDesktop to Applications.
+2. Open **Golden Field** or choose your own panorama. Select the displays you want to include.
+3. Try **Photo Align** from your usual seat. Use an iPhone or iPad through Continuity Camera, or open a photo of the on-screen markers. Fine-tune the horizon with Camera Height and the manual guides.
+4. Use **Preview** to check the result before applying it. Save the set to reuse your alignment.
+
+You can also pair light and dark photos, add an iPhone or iPad to the layout, and share its wallpaper with AirDrop.
+
+## Beta feedback
+
+Please tell us how the seams look on your setup, especially after reconnecting a dock or switching Spaces. Include your macOS version, display arrangement and build 37 when you [send feedback](https://cavalcade.dev/polydesktop/support/).
+
+Your photos stay on your Mac. Usage statistics are on by default and crash reporting is off. Change either in **Settings → Privacy**. [Privacy policy](https://cavalcade.dev/polydesktop/privacy/)
+
+The ZIP is for Sparkle updates and manual installation. You only need one download.</description>
+      <enclosure url="https://github.com/mikebedar/polydesktop-releases/releases/download/v0.1/PolyDesktop-0.1.zip" type="application/octet-stream" length="24490231" sparkle:edSignature="kIUAIXoBCfeFxhi0RetgUm8qB013Yf20veGs//OxyJkFj0If+6vQOOZhddabIGoNevwYb6sg2oVKVZwKm6oJBg==" />
+    </item>
   </channel>
 </rss>
